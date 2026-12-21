@@ -1,0 +1,22 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+@'
+# Temporary Neovim files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Personal/local configuration
+.local.lua
+'@ | Set-Content .gitignore
